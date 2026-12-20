@@ -1,4 +1,5 @@
-# 🏋️‍♂️ FitAssist — AI-Powered Smart Fitness & Nutrition Copilot
+# 🏋️‍♂️ FitAssist — FitAssist: An AI-Powered Personalized Fitness Trainer for Workout Optimization and Nutrition Guidance
+
 
 FitAssist is an end-to-end intelligent fitness application combining real-time computer vision, personalized AI coaching, tailored workout routines, comprehensive nutrition tracking, and health metrics analytics into a single cohesive platform.
 
